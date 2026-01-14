@@ -1,0 +1,75 @@
+
+@media screen and (min-width: 1000px) {
+    main {
+        margin: 80px;
+        
+        display: grid;
+        grid-template-columns: repeat(2, 50%);
+        grid-template-rows: repeat(2, 60%);
+    }
+
+    .title-section h1 {
+        font-size: 50px;
+        text-align: justify;
+    }
+
+    .title-section h2 {
+        font-size: 20px;
+        margin-top: 10px;
+        text-align: justify;
+    }
+    
+    .div-star {
+       width: 60%;
+       display: flex;
+       align-items: center;
+       justify-content: space-evenly;
+       padding: 10px 0px;
+    }
+
+    .div-star img {
+        height: 15px;
+    }
+
+    .cards-section {
+        grid-column-start: 1;
+        grid-column-end: 3;
+         
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+    }
+   
+    .div-cards {
+        width: 350px;
+        height: 250px;
+        font-size: 18px;
+        line-height: 1.2em;
+    }
+
+    
+    #div-star-review {
+        position: relative;
+        right: 50px;
+    }
+
+    #div-star-besttech {
+        position: relative;
+        left: 50px;
+    }
+
+    .perfil h3 {
+        font-size: 18px;
+    }
+
+    #div-cards-colton {
+        position: relative;
+        bottom: 20px;
+    }
+
+    #div-cards-anne {
+        position: relative;
+        top: 20px;
+    }
+
+}
