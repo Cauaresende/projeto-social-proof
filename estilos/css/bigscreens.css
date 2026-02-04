@@ -21,10 +21,11 @@
     
     .div-star {
        width: 60%;
+       padding: 10px 0px;
+
        display: flex;
        align-items: center;
        justify-content: space-evenly;
-       padding: 10px 0px;
     }
 
     .div-star img {
